@@ -6,7 +6,7 @@ Applied AI engineer building evaluated RAG and multi-agent systems for banking.
 
 Applied AI engineer with 2.5 years in regulated banking and credit card operations (HSBC, Synchrony Financial) and a Master's in Business Analytics (AI specialization). I build production-style Python systems for banking use cases: hybrid RAG, LangGraph multi-agent workflows, FastAPI + Docker services, and evaluation harnesses.
 
-[Live demo](LIVE_DEMO_URL) · [Resume](RESUME_URL) · [LinkedIn](LINKEDIN_URL)
+[Live demo](https://recovery-desk.apps.grok.bot) · [Resume](https://github.com/steff1201001/steff1201001/blob/main/Riyanka_Steffy_Sylvester_Resume_FDE.docx)
 
 Currently: Building and evaluating RAG and multi-agent systems for banking use cases.
 
