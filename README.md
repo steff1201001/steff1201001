@@ -1,10 +1,22 @@
+<!--
+Cartoon concept: a professional, friendly illustration of a woman AI engineer
+with South Asian features, seated at a desk in a navy blazer. Three screens show
+a RAG pipeline (dense retrieval, BM25, reciprocal rank fusion, citations), a
+LangGraph agent flow, and a FastAPI request. The loop is subtle: a pipeline
+highlight moves, an agent node travels the graph, a cursor blinks, keys light
+up, and small particles drift. The file is assets/ai-engineer-desk.gif.
+GitHub cannot run JavaScript in a README, so the animation is a GIF.
+-->
+
+<p align="center">
+  <img src="assets/ai-engineer-desk.gif" alt="Animated illustration of an AI engineer working across RAG, LangGraph, and FastAPI screens" width="720" />
+</p>
+
 # Riyanka Steffy Sylvester
 
 **Forward Deployed Engineer | Applied AI & LLM Solutions | Financial Services**
 
-Applied AI engineer building evaluated RAG and multi-agent systems for banking.
-
-Applied AI engineer with 2.5 years in regulated banking and credit card operations (HSBC, Synchrony Financial) and a Master's in Business Analytics (AI specialization). I build production-style Python systems for banking use cases: hybrid RAG, LangGraph multi-agent workflows, FastAPI + Docker services, and evaluation harnesses.
+Applied AI engineer moving into forward deployed engineering. 2.5 years of Python engineering and customer-facing work in regulated banking and credit card operations at HSBC and Synchrony Financial. Master's in Business Analytics with AI specialization (University of North Texas). Builds production-style AI systems in Python: hybrid RAG with evaluation harnesses, LangGraph multi-agent workflows with human-in-the-loop and audit logging, and containerized FastAPI services.
 
 [Live demo](https://recovery-desk.apps.grok.bot) · [Resume](https://github.com/steff1201001/steff1201001/blob/main/Riyanka_Steffy_Sylvester_Resume_FDE.docx)
 
@@ -32,10 +44,14 @@ Python, FastAPI, Docker, BM25
 
 ## Skills
 
-Python, LangChain, LangGraph, FastAPI, Docker, Chroma, evaluation (golden sets, LLM-as-judge).
+Hybrid RAG (dense + BM25, reranking) · LangGraph multi-agent systems · Tool calling · Agent memory · Human-in-the-loop · Structured outputs · LLM evaluation · FastAPI · Docker
 
 ## Experience
 
 - **Python Backend Engineer, HSBC** — data pipelines, CRM integrations, automated reporting, root-cause analysis
 - **Financial Services Analyst, Synchrony Financial** — credit card operations, FCR metrics, runbooks
 - **M.S. Business Analytics, AI specialization** — University of North Texas
+
+## Contact
+
+GitHub: [github.com/steff1201001](https://github.com/steff1201001)
